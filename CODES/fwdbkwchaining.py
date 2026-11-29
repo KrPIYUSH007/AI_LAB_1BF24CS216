@@ -5,7 +5,6 @@ def parse(atom):
     name, rest = atom.split('(', 1)
     args = [x.strip() for x in rest[:-1].split(',')]
     return (name.strip(), args)
-
 def fmt(atom):
     return f"{atom[0]}({','.join(atom[1])})" if atom[1] else atom[0]
 
